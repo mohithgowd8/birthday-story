@@ -328,7 +328,7 @@ export class LockScreen {
             <!-- Keepsake Tag Badge -->
             <div class="keepsake-edition-pill lock-stagger">
               <span class="keepsake-dot"></span>
-              <span>For Saniya · Birthday Surprise</span>
+              <span>Birthday Surprise</span>
             </div>
 
             <!-- Custom Illustrated & Animated Plush Teddy Bear Holding a Glowing Gift -->
