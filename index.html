@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Story of Our Memories — For Saniya</title>
+  <meta name="description" content="A cinematic, animated journey of memories, trust, and friendship celebrating Saniya's birthday." />
+
+  <!-- Google Fonts: Script Calligraphy, Classic Serif & Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Caveat:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Great+Vibes&family=Outfit:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    body.story-locked #ambient-canvas,
+    body.story-locked .top-nav,
+    body.story-locked #chapters-drawer,
+    body.story-locked #story-viewport,
+    body.story-locked .bottom-nav {
+      display: none !important;
+    }
+  </style>
+  <script type="module" crossorigin src="./assets/index-COfY6zKg.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CYVwVOzB.css">
+</head>
+<body class="story-locked">
+  <!-- Birthday Gift Lock Screen Entry Mount -->
+  <div id="lock-screen-root"></div>
+
+  <!-- Ambient Atmospheric Canvas (Stardust & Floating Golden Fireflies) -->
+  <canvas id="ambient-canvas" class="ambient-canvas"></canvas>
+
+  <!-- Top Navigation Bar (Restrained & Translucent) -->
+  <header class="top-nav" aria-label="Experience controls">
+    <div class="experience-indicator">
+      <span class="indicator-dot"></span>
+      <span class="indicator-label" id="chapter-label">01 / 11 · The Beginning</span>
+    </div>
+
+    <div class="top-controls">
+      <button id="sound-toggle" class="control-btn" aria-label="Toggle atmospheric sound" title="Sound (M)">
+        <svg class="sound-icon sound-on hidden" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+        </svg>
+        <svg class="sound-icon sound-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+          <line x1="23" y1="9" x2="17" y2="15"></line>
+          <line x1="17" y1="9" x2="23" y2="15"></line>
+        </svg>
+        <span class="btn-text">Audio</span>
+      </button>
+
+      <button id="chapters-menu-btn" class="control-btn icon-only" aria-label="Open timeline index" title="Timeline Index">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="17" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Slide-out Timeline Drawer -->
+  <aside id="chapters-drawer" class="chapters-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-title-group">
+        <span class="drawer-tagline">Timeline</span>
+        <h3>Story of Our Memories</h3>
+      </div>
+      <button id="close-drawer-btn" class="close-btn" aria-label="Close timeline">&times;</button>
+    </div>
+    <nav class="drawer-nav">
+      <ul id="chapters-list">
+        <!-- Populated dynamically via JS -->
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Vertical Story Viewport (One Scroll = One Complete Chapter) -->
+  <main id="story-viewport" class="story-viewport">
+
+    <!-- ======================================================================
+         CHAPTER 1 — THE BEGINNING
+         Edge-to-edge celestial night sky with floating golden typography
+         ====================================================================== -->
+    <section class="story-scene active" data-index="0" id="chapter-01"
+      style="--bg-image: url('./assets/backgrounds/scene_01.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+      <div class="scene-content layout-cinema-center">
+        <div class="cinema-floating-block fade-in-up">
+          <span class="prologue-tag">A Celebration of Friendship</span>
+          <h1 class="calligraphy-title glow-gold">Story of Our Memories</h1>
+          <div class="title-heart">♡</div>
+          <p class="subtitle-text">
+            Some beautiful stories begin with the smallest moments.
+          </p>
+          <div class="action-wrap" style="margin-top: 28px;">
+            <button class="gold-pill-btn" id="enter-story-btn">
+              <span>Enter Our Story</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="1">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 2 — AUGUST 4: THE FIRST DAY
+         Classroom Environment 85% visible; cinematic subtitle strip at bottom
+         ====================================================================== -->
+    <section class="story-scene" data-index="1" id="chapter-02"
+      style="--bg-image: url('./assets/backgrounds/scene_04.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <!-- Spatial College Badge in Scene Sky/Upper-Left -->
+      <div class="scene-ambient-header">
+        <div class="college-ambient-tag">
+          <span class="ambient-tag-icon">🏛️</span>
+          <span>Ramachandra College of Engineering · First Year B.Tech</span>
+        </div>
+      </div>
+
+      <!-- Presentation Spotlight Tag (Anchored into classroom depth) -->
+      <div class="scene-spatial-anchor classroom-screen-anchor">
+        <div class="presentation-lens-pill">
+          <span class="lens-glow-dot"></span>
+          <span>Self-Introduction Classroom Presentation</span>
+        </div>
+      </div>
+
+      <!-- Cinematic Lower-Third Narration Tray (Unblocks the entire classroom) -->
+      <div class="scene-content layout-lower-third">
+        <div class="cinema-subtitle-tray fade-in-up">
+          <span class="scene-chapter-eyebrow august-date-eyebrow">August 4 · The First Day</span>
+          <div class="narration-staged-lines">
+            <p class="staged-line active">
+              August 4. My first year of B.Tech had begun at Ramachandra College of Engineering.
+            </p>
+            <p class="staged-line">
+              That day, during a self-introduction presentation where students were introducing themselves, I saw Saniya for the first time.
+            </p>
+            <p class="staged-line italic-gold">
+              I didn’t speak to her then—at that moment, I had no idea how important this person would eventually become in my life.
+            </p>
+            <p class="staged-line quiet-fade">
+              It was just an ordinary day in college. But sometimes, an ordinary day becomes the beginning of a beautiful memory.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="2">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 3 — THE MATHS RECORD
+         Classroom benches visible; 3D Record Notebook Prop + Spatial Dialogue
+         ====================================================================== -->
+    <section class="story-scene" data-index="2" id="chapter-03"
+      style="--bg-image: url('./assets/backgrounds/scene_05.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <!-- Spatial Bench Position Markers (Layered into classroom depth) -->
+      <div class="scene-ambient-header">
+        <div class="spatial-benches-bar">
+          <div class="bench-pin me-bench">
+            <span class="pin-dot me-dot"></span>
+            <span class="pin-label">2nd Bench · ME</span>
+          </div>
+          <div class="bench-distance-line">
+            <span>⇄</span>
+          </div>
+          <div class="bench-pin saniya-bench">
+            <span class="pin-dot saniya-dot"></span>
+            <span class="pin-label">3rd Bench · SANIYA</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Physical Tactile Prop: Maths Record Notebook with Room Sticky Note -->
+      <div class="scene-spatial-anchor notebook-prop-anchor">
+        <div class="tactile-notebook-prop">
+          <div class="notebook-spine"></div>
+          <div class="notebook-body">
+            <div class="notebook-gold-header">MATHEMATICS RECORD</div>
+            <div class="notebook-sticky-note">
+              <span class="sticky-pin">📌</span>
+              <span class="sticky-text">Submission Room:</span>
+              <span id="editable-room-number" class="editable-room-number-tag" contenteditable="true" spellcheck="false" title="Click to edit room number">[Room 204]</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cinematic Lower Dialogue & Narration Tray -->
+      <div class="scene-content layout-lower-third">
+        <div class="cinema-subtitle-tray fade-in-up">
+          <span class="scene-chapter-eyebrow">Our First Words · The Maths Record</span>
+
+          <!-- Restrained Cinematic Dialogue Exchange -->
+          <div class="dialogue-cinema-strip">
+            <div class="dialogue-cinema-line context-line">
+              <span class="dialogue-action-note">While I was searching for the maths record submission room...</span>
+            </div>
+            <div class="dialogue-cinema-line saniya-line">
+              <span class="character-name-badge saniya-badge">SANIYA:</span>
+              <span class="dialogue-words">“The submission room is [Room 204].”</span>
+            </div>
+            <div class="dialogue-cinema-line me-line">
+              <span class="character-name-badge">ME:</span>
+              <span class="dialogue-words">“Oh, okay. Thank you!”</span>
+            </div>
+          </div>
+
+          <div class="narration-staged-lines" style="margin-top: 10px;">
+            <p class="staged-line">
+              That day, I was sitting on the second bench, and Saniya was sitting on the third.
+              I needed to submit my maths record and was searching for the room because I didn’t know where to submit it.
+              I hadn’t asked anyone—while I was searching, Saniya told me the room number herself.
+            </p>
+            <p class="staged-line italic-gold">
+              It was a small moment, yet it became our first direct conversation.
+              I never imagined that such a simple moment would become one of the memories I wanted to preserve.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="3">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 4 — OUR FIRST WHATSAPP CHAT
+         Evening desk environment with a realistic smartphone device
+         ====================================================================== -->
+    <section class="story-scene" data-index="3" id="chapter-04"
+      style="--bg-image: url('./assets/backgrounds/scene_06.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-split-device">
+        <!-- Realistic Smartphone Mockup Resting in the Scene -->
+        <div class="realistic-smartphone-device fade-in-up">
+          <div class="phone-chassis">
+            <div class="phone-speaker-notch"></div>
+            <div class="phone-screen-glare"></div>
+
+            <div class="phone-screen-content">
+              <!-- Messenger Header -->
+              <div class="messenger-top-bar">
+                <div class="messenger-avatar">S</div>
+                <div class="messenger-meta">
+                  <div class="contact-name">Saniya ♡</div>
+                  <div class="contact-status"><span class="live-dot"></span>online</div>
+                </div>
+                <button class="chat-replay-btn" id="replay-chat-ch4-btn" title="Replay conversation">↺</button>
+              </div>
+
+              <!-- Animated Message Bubbles Area -->
+              <div class="messenger-stream" id="chat-messages-ch4">
+                <!-- Dynamically typed and revealed via UIController -->
+              </div>
+
+              <!-- Messenger Input Mockup -->
+              <div class="messenger-bottom-bar">
+                <span class="mock-text">Message...</span>
+                <span class="mock-send">➤</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accompanying Cinematic Narration Tray in Quiet Side Area -->
+        <div class="cinema-side-narrative fade-in-up">
+          <span class="scene-chapter-eyebrow">First Message · From College to Text</span>
+          <h2 class="serif-title" style="margin-bottom: 8px;">Our First WhatsApp Chat</h2>
+          <div class="divider-line" style="margin: 6px 0 12px;"></div>
+
+          <div class="narration-staged-lines">
+            <p class="staged-line">
+              After our first conversation in college, I messaged her to ask for the maths notes and assignment.
+            </p>
+            <p class="staged-line">
+              She replied, “Ha, okay.” When I said “Thank you,” she asked “Enduku thank you?”—and I replied, “Reply ichinanduku.” It was our first conversation.
+            </p>
+            <p class="staged-line italic-gold">
+              At first, we mostly talked at night. Gradually, our conversations became more frequent.
+              We started talking in the mornings too, and soon, talking every day became part of our routine.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="4">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 5 — OUR DAILY CONVERSATIONS
+         Translucent floating daily timeline stream across morning to night
+         ====================================================================== -->
+    <section class="story-scene" data-index="4" id="chapter-05"
+      style="--bg-image: url('./assets/backgrounds/scene_02.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-cinema-center">
+        <!-- Floating Ambient Timeline Stream (Translucent, scenery visible behind) -->
+        <div class="cinema-stream-wrapper fade-in-up">
+          <span class="scene-chapter-eyebrow">Everyday Rhythm</span>
+          <h2 class="serif-title" style="margin-bottom: 4px;">Our Daily Conversations</h2>
+          <div class="divider-line" style="margin: 6px auto 14px;"></div>
+
+          <div class="cinema-subtitle-tray" style="margin-top: 14px; max-width: 640px;">
+            <p class="staged-line">
+              Slowly, our conversations became part of my everyday life. A “Good morning” message, asking “Bus ekkava?” after boarding the bus, and a simple “Tinnava?” asking whether she had eaten.
+            </p>
+            <p class="staged-line italic-gold">
+              And conversations after college that sometimes continued until 9:30 or 10:30 at night.<br />
+              None of these moments needed to be extraordinary. Their beauty was in how naturally they became part of our routine.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="5">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 6 — APRIL 1, 11:48 AM: OUR FIRST PHONE CONVERSATION
+         Realistic Phone UI with Clear Pick Up Button & Line-by-Line Dialogue
+         ====================================================================== -->
+    <section class="story-scene" data-index="5" id="chapter-06"
+      style="--bg-image: url('./assets/backgrounds/scene_07.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-split-device">
+        <!-- Believable Phone Device Mockup -->
+        <div class="realistic-smartphone-device fade-in-up">
+          <div class="phone-chassis">
+            <div class="phone-speaker-notch"></div>
+            <div class="phone-screen-glare"></div>
+
+            <div class="phone-screen-content phone-call-screen">
+              <!-- Attempt 1 State -> Callback with Pick Up Button -->
+              <div class="call-incoming-view" id="call-incoming-view">
+                <div class="attempt-banner">
+                  <span class="badge-tag">Attempt 1</span>
+                  <span>First call ended before talking</span>
+                </div>
+
+                <div class="caller-pulse-avatar">
+                  <span class="avatar-letter">S</span>
+                  <div class="pulse-ring ring-1"></div>
+                  <div class="pulse-ring ring-2"></div>
+                </div>
+
+                <h3 class="caller-name">Saniya ♡</h3>
+                <p class="call-status-label" id="call-status-text">Calling back · 11:48 AM</p>
+
+                <p class="pickup-hint" id="pickup-hint">Connecting automatically...</p>
+              </div>
+
+              <!-- Connected State (Reveals automatically after ~2s or on Pick Up) -->
+              <div class="call-connected-view hidden" id="call-connected-view">
+                <div class="call-timer-badge" id="call-timer-badge">Connected · 00:00</div>
+
+                <div class="audio-waves">
+                  <span class="wave-bar"></span>
+                  <span class="wave-bar"></span>
+                  <span class="wave-bar"></span>
+                  <span class="wave-bar"></span>
+                  <span class="wave-bar"></span>
+                </div>
+
+                <!-- Line-by-Line Connected Dialogue Stream -->
+                <div class="call-dialogue-stream" id="call-dialogue-stream">
+                  <div class="phone-dialogue-item me" data-step="1">
+                    <span class="dialogue-speaker">ME:</span>
+                    <span class="dialogue-text">“hello”</span>
+                  </div>
+                  <div class="phone-dialogue-item me" data-step="2">
+                    <span class="dialogue-speaker">ME:</span>
+                    <span class="dialogue-text">“hello ...”</span>
+                  </div>
+                  <div class="phone-dialogue-item saniya" data-step="3">
+                    <span class="dialogue-speaker">SANIYA:</span>
+                    <span class="dialogue-text">“hello ...”</span>
+                  </div>
+                  <div class="phone-dialogue-item me" data-step="4">
+                    <span class="dialogue-speaker">ME:</span>
+                    <span class="dialogue-text">“ha..”</span>
+                  </div>
+                  <div class="phone-dialogue-item saniya" data-step="5">
+                    <span class="dialogue-speaker">SANIYA:</span>
+                    <span class="dialogue-text">“tinnava?”</span>
+                  </div>
+                  <div class="phone-dialogue-item me" data-step="6">
+                    <span class="dialogue-speaker">ME:</span>
+                    <span class="dialogue-text">“ledhu inka..”</span>
+                  </div>
+                  <div class="phone-dialogue-item saniya" data-step="7">
+                    <span class="dialogue-speaker">SANIYA:</span>
+                    <span class="dialogue-text">“tinu..”</span>
+                  </div>
+                  <div class="phone-dialogue-item me" data-step="8">
+                    <span class="dialogue-speaker">ME:</span>
+                    <span class="dialogue-text">“ha ok nuvvu tinnava”</span>
+                  </div>
+                  <div class="phone-dialogue-item saniya" data-step="9">
+                    <span class="dialogue-speaker">SANIYA:</span>
+                    <span class="dialogue-text">“ledhu...”</span>
+                  </div>
+                  <div class="phone-dialogue-item me" data-step="10">
+                    <span class="dialogue-speaker">ME:</span>
+                    <span class="dialogue-text">“enduku tinaledhu”</span>
+                  </div>
+                  <div class="phone-dialogue-item saniya" data-step="11">
+                    <span class="dialogue-speaker">SANIYA:</span>
+                    <span class="dialogue-text">“nuvvu tinaledhu ani....”</span>
+                  </div>
+                </div>
+
+                <div class="call-happy-moment hidden" id="call-happy-moment">
+                  ♡ Hearing her voice for the first time made me so happy—it became a moment I still smile remembering.
+                </div>
+
+                <button class="parchment-btn" id="reconnect-call-btn" style="margin-top: 10px; font-size: 0.8rem;">
+                  ↺ Replay Call
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accompanying Cinematic Narration in Quiet Area -->
+        <div class="cinema-side-narrative fade-in-up">
+          <span class="scene-chapter-eyebrow">April 1 · 11:48 AM</span>
+          <h2 class="serif-title" style="margin-bottom: 8px;">Our First Phone Conversation</h2>
+          <div class="divider-line" style="margin: 6px 0 12px;"></div>
+
+          <div class="narration-staged-lines">
+            <p class="staged-line">
+              April 1, at 11:48 AM. I called her for the first time.
+            </p>
+            <p class="staged-line">
+              The first attempt ended before we could really talk. Then she called back.
+            </p>
+            <p class="staged-line italic-gold">
+              When the call connected, after our first “hello”, she asked “tinnava?”—and when I asked why she hadn’t eaten yet, she said “nuvvu tinaledhu ani....”
+            </p>
+            <p class="staged-line quiet-fade">
+              It was such a simple conversation, yet talking to her like that filled me with genuine happiness.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="6">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 7 — JUNE 2: OUR FIRST VIDEO CALL
+         Video Viewfinder with Lens Bokeh & 59s Timer Count
+         ====================================================================== -->
+    <section class="story-scene" data-index="6" id="chapter-07"
+      style="--bg-image: url('./assets/backgrounds/scene_08.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-cinema-center">
+        <div class="cinema-stream-wrapper fade-in-up" style="max-width: 580px;">
+          <span class="scene-chapter-eyebrow">June 2 · First & Only Video Call</span>
+          <h2 class="serif-title" style="margin-bottom: 6px;">June 2</h2>
+
+          <!-- Clean Immersive Video Call Frame -->
+          <div class="cinema-video-frame">
+            <div class="video-viewfinder-glass">
+              <div class="video-caller-badge">
+                <span class="video-cam-dot"></span>
+                <span>Saniya</span>
+                <span class="video-call-timer" id="video-call-timer">00:00</span>
+              </div>
+
+              <!-- Unaccepted Overlay -->
+              <div class="video-unaccepted-overlay" id="video-unaccepted-overlay">
+                <div class="caller-pulse-avatar small">
+                  <span class="avatar-letter">S</span>
+                </div>
+                <p style="font-size: 0.95rem; color: #fff; margin-bottom: 14px;">June 2 · Incoming Video Call...</p>
+                <button class="video-accept-btn" id="accept-video-btn">
+                  <span>Accept Video</span>
+                </button>
+              </div>
+
+              <!-- Connected View (59 Seconds Timer) -->
+              <div class="video-connected-overlay hidden" id="video-connected-overlay">
+                <div class="cinematic-lens-overlay"></div>
+                <div class="video-narrative-box">
+                  <p class="vid-lead">First & Only Video Call</p>
+                  <p class="vid-sub">Counting 59 seconds of happiness...</p>
+                  <div class="video-progress-wrap">
+                    <div class="video-progress-fill" id="video-progress-fill"></div>
+                  </div>
+                </div>
+                <div class="video-ctrl-row">
+                  <button class="video-end-btn" id="fast-forward-video-btn" title="Skip to 00:59">Finish (00:59)</button>
+                  <button class="video-end-btn" id="end-video-btn">End Call</button>
+                </div>
+              </div>
+
+              <!-- Call Ended View (Warm Emotional Reflection) -->
+              <div class="video-ended-overlay hidden" id="video-ended-overlay">
+                <p class="call-ended-title">Call Ended · 59 seconds</p>
+                <p class="call-ended-quote">“When the call ended, I felt happy tears.”</p>
+                <p class="call-ended-sub">Sometimes, a moment doesn’t have to last long to become unforgettable.</p>
+                <button class="parchment-btn" id="replay-video-btn" style="margin-top: 10px; font-size: 0.85rem;">↺ Replay</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Narration Tray -->
+          <div class="cinema-subtitle-tray" style="margin-top: 14px;">
+            <p class="staged-line">
+              June 2. Our first video call. It lasted only about 59 seconds.
+              To someone else, that might have seemed like a very short call. But for me, it was a moment filled with happiness.
+            </p>
+            <p class="staged-line italic-gold">
+              When the call ended, I felt happy tears.<br />
+              Sometimes, a moment doesn’t have to last long to become unforgettable. And this was one of those moments.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="7">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 8 — THE WORDS I WILL NEVER FORGET
+         Pure Night Sky Artwork 100% visible; Floating Illuminated Typography
+         ====================================================================== -->
+    <section class="story-scene" data-index="7" id="chapter-08"
+      style="--bg-image: url('./assets/backgrounds/scene_09.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-cinema-center">
+        <!-- Floating Celestial Typography Directly on Night Sky (Zero Obstructive Boxes!) -->
+        <div class="cinema-celestial-quote-block fade-in-up">
+          <span class="prologue-tag">A Sacred Trust</span>
+          <h2 class="serif-title" style="margin-bottom: 12px;">The Words I Will Never Forget</h2>
+          <div class="divider-line" style="margin: 8px auto 20px;"></div>
+
+          <div class="trust-quotes-stream">
+            <div class="telugu-illuminated-quote" id="telugu-radiant-quote">
+              “నేను నాకన్నా ఎక్కువ నిన్ను నమ్ముతాను.”
+            </div>
+            <div class="english-meaning-quote" id="english-translated-quote">
+              “I trust you more than I trust myself.”
+            </div>
+          </div>
+
+          <div class="cinema-subtitle-tray" style="margin-top: 24px; max-width: 620px;">
+            <p class="staged-line">
+              One day, I asked her how much she trusted me. Her answer was something I never expected.
+            </p>
+            <p class="staged-line italic-gold">
+              “I trust you more than I trust myself.”<br />
+              Those words made me incredibly happy. In that moment, I felt that our friendship was something truly special.
+              Some words stay in your memory long after the conversation has ended.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="8">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 9 — A FRIENDSHIP MADE OF LITTLE MOMENTS
+         Golden Sunset Horizon with Floating Memory Nodes
+         ====================================================================== -->
+    <section class="story-scene" data-index="8" id="chapter-09"
+      style="--bg-image: url('./assets/backgrounds/scene_10.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-cinema-center">
+        <div class="cinema-stream-wrapper fade-in-up" style="max-width: 720px;">
+          <span class="scene-chapter-eyebrow">Our Story in Moments</span>
+          <h2 class="serif-title" style="margin-bottom: 6px;">A Friendship Made of Little Moments</h2>
+          <div class="divider-line" style="margin: 6px auto 14px;"></div>
+
+          <!-- Cinematic Filmstrip / Floating Memory Nodes -->
+          <div class="floating-memory-filmstrip">
+            <div class="memory-film-cell" data-target="1">
+              <span class="cell-glyph">🏛️</span>
+              <span class="cell-title">August 4</span>
+              <span class="cell-detail">Classroom Presentation</span>
+            </div>
+            <div class="memory-film-cell" data-target="2">
+              <span class="cell-glyph">📘</span>
+              <span class="cell-title">Maths Record</span>
+              <span class="cell-detail">2nd to 3rd Bench Words</span>
+            </div>
+            <div class="memory-film-cell" data-target="3">
+              <span class="cell-glyph">💬</span>
+              <span class="cell-title">First Message</span>
+              <span class="cell-detail">“Ha, okay.”</span>
+            </div>
+            <div class="memory-film-cell" data-target="4">
+              <span class="cell-glyph">☀️</span>
+              <span class="cell-title">Daily Routine</span>
+              <span class="cell-detail">Bus to 10:30 PM</span>
+            </div>
+            <div class="memory-film-cell" data-target="5">
+              <span class="cell-glyph">📞</span>
+              <span class="cell-title">April 1 · 11:48 AM</span>
+              <span class="cell-detail">“Tinnava?”</span>
+            </div>
+            <div class="memory-film-cell" data-target="6">
+              <span class="cell-glyph">📹</span>
+              <span class="cell-title">June 2</span>
+              <span class="cell-detail">59s Video Call</span>
+            </div>
+            <div class="memory-film-cell cell-trust" data-target="7">
+              <span class="cell-glyph">💎</span>
+              <span class="cell-title desktop-only-title">Words of Trust</span>
+              <span class="cell-title mobile-only-title">WhatsApp Trust</span>
+              <span class="cell-detail">“I trust you more than myself”</span>
+              <span class="mobile-trust-connection">Those words turned every little moment we shared into a friendship built on true trust and care.</span>
+            </div>
+          </div>
+
+          <!-- Restrained Narration -->
+          <div class="cinema-subtitle-tray" style="margin-top: 14px;">
+            <p class="staged-line">
+              When I look back, I don’t see just a collection of messages or calls.
+              I remember the first time we spoke. I remember the first message.
+              I remember the ordinary questions, the daily conversations, and the moments that made me happy.
+              I remember the first phone call. I remember the 59-second video call.
+              And I remember the words that made me feel how much our friendship meant.
+            </p>
+            <p class="staged-line italic-gold">
+              We have had our imperfect moments too, but I want this story to focus on the memories, the happiness, and the friendship that I value.
+              I hope that, as time moves forward, our friendship continues to grow stronger.
+            </p>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="9">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 10 — DECEMBER 18: HAPPY BIRTHDAY, SANIYA!
+         Celebration Table, Ambient Candle & Birthday Reveal
+         ====================================================================== -->
+    <section class="story-scene" data-index="9" id="chapter-10"
+      style="--bg-image: url('./assets/backgrounds/scene_11.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-cinema-center">
+        <div class="cinema-birthday-stage fade-in-up">
+          <span class="date-badge">December 18</span>
+          <h2 class="calligraphy-title glow-gold">Happy Birthday, Saniya! ♡</h2>
+          <div class="divider-line" style="margin: 8px auto 14px;"></div>
+
+          <!-- Realistic Birthday Cake Visual with Candle Flame -->
+          <div class="birthday-cake-visual" id="cake-container">
+            <div class="cake-candle">
+              <div class="candle-flame" id="candle-flame"></div>
+              <div class="candle-wick"></div>
+              <div class="candle-stick"></div>
+            </div>
+            <div class="cake-layer layer-top"></div>
+            <div class="cake-layer layer-bottom"></div>
+          </div>
+
+          <p class="subtitle-text" id="birthday-body-text" style="margin-top: 14px; max-width: 540px;">
+            Today is your special day. A celebration of your warmth, your sincerity, and every memory that has shaped our friendship.
+          </p>
+
+          <div class="action-wrap" style="margin-top: 20px;">
+            <button class="gold-pill-btn celebration-btn" id="cake-wish-btn">
+              <span>✨ Make a Wish & Blow Candle</span>
+            </button>
+            <button class="gold-pill-btn" id="open-your-letter-nav-btn" style="background: linear-gradient(135deg, #e2ba6a 0%, #c49746 100%);">
+              <span>Open Your Letter →</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <button class="mobile-jump-btn" aria-label="Scroll to next chapter" data-next="10">↓</button>
+    </section>
+
+    <!-- ======================================================================
+         CHAPTER 11 — THE SEALED LETTER
+         Warm vintage desk; 3D Sealed Wax Envelope Unfolding into Letter
+         ====================================================================== -->
+    <section class="story-scene" data-index="10" id="chapter-11"
+      style="--bg-image: url('./assets/backgrounds/scene_12.jpg');">
+      <div class="scene-bg"></div>
+      <div class="cinematic-film-vignette"></div>
+
+      <div class="scene-content layout-cinema-center">
+        <div class="envelope-interactive-card fade-in-up" id="envelope-container">
+
+          <!-- Sealed Envelope View -->
+          <div class="envelope-sealed-view" id="envelope-sealed-view">
+            <span class="prologue-tag">For You</span>
+            <h2 class="calligraphy-title glow-gold">A Little Letter for You</h2>
+
+            <div class="envelope-3d-mockup" id="wax-seal-click-target">
+              <div class="envelope-flap" id="envelope-flap"></div>
+              <div class="wax-seal-circle">
+                <span>S</span>
+              </div>
+            </div>
+
+            <p class="seal-hint">Tap wax seal to open</p>
+            <div class="action-wrap">
+              <button class="gold-pill-btn" id="open-letter-btn">
+                <span>Open the Letter</span>
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Unfolded Letter Parchment Area (Permanent & Read-Only) -->
+          <div class="letter-unfolded-view hidden" id="letter-unfolded-view">
+            <div class="parchment-sheet scrollable-content" id="parchment-sheet">
+              <div class="parchment-header">
+                <span class="letter-meta">A Letter for You · December 18</span>
+                <h3 class="letter-greeting" id="letter-greeting">Dear Sonu, Ammu ♡</h3>
+              </div>
+              <div class="parchment-body" id="letter-body">Ninnu first time chusinappudu, okaroju neetho intha close avuthanu ani assalu anukoledu. Ninnu kalusthanu ani anukoledu, matladathanu ani anukoledu, intha attach avuthanu ani kuda anukoledu. Kani chusthu chusthu nuvvu na daily routine lo oka part aipoyav.
+
+Ammu, nijam cheppalante, nenu evarini inthala care cheyyaledu, inthala own chesukoledu. Nenu neekosam em chesina, adi nee meeda unna ishtam, care thone.
+
+Sonu, naaku nuvvu entha special oo words lo cheppadam kastam. Nuvvu na life lo undadam naaku chala happiness. Thank you for becoming such an important part of my life.
+
+Nuvvu eppudu ilage undali. Naatho ekkuva matladuthu undali, time isthu undali. Ninnu disturb chesthunna ani anukoku, nee time konchem naaku kuda kavali. Mana conversations, mana silly moments, mana happiness anni eppatiki ilage undali.
+
+Inkem anukoku Ammu, naaku kavalsindi okkate. Nuvvu na life lo eppatiki oka special friend ga undali. Enni years ayina, enni changes vachina, mana friendship matram change avvakudadhu.
+
+Stay the same, Sonu. Stay in my life, Ammu. Forever friends, just like this.</div>
+              <div class="parchment-footer">
+                <p class="letter-salutation" id="letter-salutation">With lots of love,</p>
+                <p class="letter-signature" id="letter-signature">♡ #76🙈</p>
+              </div>
+
+              <!-- Telugu Climax Script and Meaning -->
+              <div class="story-continuation-block">
+                <div class="telugu-climax-script">
+                  “Mana story inka continue avvali…”
+                </div>
+                <div class="telugu-meaning-caption">
+                  Meaning: “Our story should continue…”
+                </div>
+              </div>
+
+              <div class="parchment-actions">
+                <button class="parchment-btn" id="close-letter-view-btn">Fold Letter</button>
+                <button class="gold-pill-btn" id="open-final-wish-btn">
+                  <span>Final Birthday Wish ✨</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Final Birthday Ending Reveal (Smooth transition after reading the letter) -->
+          <div class="final-birthday-ending hidden" id="final-birthday-ending">
+            <div class="ending-golden-aura" aria-hidden="true"></div>
+            <span class="prologue-tag">December 18 · A Forever Wish</span>
+            <h2 class="calligraphy-title glow-gold final-wish-heading">
+              Many More Happy Returns of the Day, Saniya!
+            </h2>
+            <div class="divider-line" style="margin: 12px auto 16px;"></div>
+            <p class="final-wish-message">
+              Looking back at every memory in this little story—from that first quiet day in class to this very moment—celebrating you and our friendship will always be one of the happiest memories of my life.
+            </p>
+            <p class="final-wish-sub">
+              “Mana story inka continue avvali…”
+            </p>
+            <div class="action-wrap" style="margin-top: 24px;">
+              <button class="parchment-btn" id="back-to-letter-btn">← Read Letter Again</button>
+              <button class="gold-pill-btn" id="replay-story-btn">
+                <span>Replay Our Story ↺</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bottom Navigation Bar (Desktop & Tablet) -->
+  <footer class="bottom-nav">
+    <button id="prev-btn" class="nav-arrow-btn" aria-label="Previous chapter" disabled>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M15 18l-6-6 6-6"/>
+      </svg>
+    </button>
+
+    <div class="timeline-track" id="timeline-track" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="11">
+      <!-- 11 Pips dynamically populated in UIController -->
+    </div>
+
+    <button id="next-btn" class="nav-arrow-btn" aria-label="Next chapter">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M9 18l6-6-6-6"/>
+      </svg>
+    </button>
+  </footer>
+
+</body>
+</html>
