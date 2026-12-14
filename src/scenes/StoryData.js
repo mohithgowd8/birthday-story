@@ -13,8 +13,8 @@ export const STORY_CHAPTERS = [
     title: 'Story of Our Memories',
     subtitle: 'Some beautiful stories begin with the smallest moments.',
     buttonText: 'Enter Our Story',
-    bgDesktop: '/assets/backgrounds/scene_01.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_01.jpg',
+    bgDesktop: './assets/backgrounds/scene_01.jpg',
+    bgMobile: './assets/scenes/mobile/scene_01.jpg',
     layout: 'center',
     theme: 'night-sky'
   },
@@ -33,8 +33,8 @@ export const STORY_CHAPTERS = [
       'It was just an ordinary day in college.',
       'But sometimes, an ordinary day becomes the beginning of a beautiful memory.'
     ],
-    bgDesktop: '/assets/backgrounds/scene_04.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_04.jpg',
+    bgDesktop: './assets/backgrounds/scene_04.jpg',
+    bgMobile: './assets/scenes/mobile/scene_04.jpg',
     layout: 'center',
     theme: 'classroom'
   },
@@ -57,8 +57,8 @@ export const STORY_CHAPTERS = [
       saniyaReply: 'The submission room is [Room 204].',
       meThanks: 'Oh, okay. Thank you!'
     },
-    bgDesktop: '/assets/backgrounds/scene_05.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_05.jpg',
+    bgDesktop: './assets/backgrounds/scene_05.jpg',
+    bgMobile: './assets/scenes/mobile/scene_05.jpg',
     layout: 'center',
     theme: 'study-desk'
   },
@@ -82,8 +82,8 @@ export const STORY_CHAPTERS = [
       { sender: 'saniya', text: 'Enduku thank you?', time: '09:17 PM' },
       { sender: 'me', text: 'Reply ichinanduku.', time: '09:18 PM' }
     ],
-    bgDesktop: '/assets/backgrounds/scene_06.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_06.jpg',
+    bgDesktop: './assets/backgrounds/scene_06.jpg',
+    bgMobile: './assets/scenes/mobile/scene_06.jpg',
     layout: 'center',
     theme: 'messaging'
   },
@@ -110,8 +110,8 @@ export const STORY_CHAPTERS = [
       { sender: 'them', tag: 'Evening', text: 'College ayyaka intiki reach ayyava?', time: '05:30 PM' },
       { sender: 'them', tag: 'Night', text: 'Still up talking... until 10:15 PM 🌙', time: '10:15 PM' }
     ],
-    bgDesktop: '/assets/backgrounds/scene_02.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_02.jpg',
+    bgDesktop: './assets/backgrounds/scene_02.jpg',
+    bgMobile: './assets/scenes/mobile/scene_02.jpg',
     layout: 'center',
     theme: 'daily-routine'
   },
@@ -142,8 +142,8 @@ export const STORY_CHAPTERS = [
       { speaker: 'ME', line: 'enduku tinaledhu' },
       { speaker: 'SANIYA', line: 'nuvvu tinaledhu ani....' }
     ],
-    bgDesktop: '/assets/backgrounds/scene_07.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_07.jpg',
+    bgDesktop: './assets/backgrounds/scene_07.jpg',
+    bgMobile: './assets/scenes/mobile/scene_07.jpg',
     layout: 'center',
     theme: 'phone-call'
   },
@@ -165,8 +165,8 @@ export const STORY_CHAPTERS = [
       'And this was one of those moments.'
     ],
     targetDuration: 59,
-    bgDesktop: '/assets/backgrounds/scene_08.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_08.jpg',
+    bgDesktop: './assets/backgrounds/scene_08.jpg',
+    bgMobile: './assets/scenes/mobile/scene_08.jpg',
     layout: 'center',
     theme: 'video-call'
   },
@@ -187,8 +187,8 @@ export const STORY_CHAPTERS = [
       'In that moment, I felt that our friendship was something truly special.',
       'Some words stay in your memory long after the conversation has ended.'
     ],
-    bgDesktop: '/assets/backgrounds/scene_09.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_09.jpg',
+    bgDesktop: './assets/backgrounds/scene_09.jpg',
+    bgMobile: './assets/scenes/mobile/scene_09.jpg',
     layout: 'center',
     theme: 'trust'
   },
@@ -219,8 +219,8 @@ export const STORY_CHAPTERS = [
       { label: 'June 2', detail: 'The 59-Second Video Call' },
       { label: 'The Trust', detail: '“నేను నాకన్నా ఎక్కువ నిన్ను నమ్ముతాను”' }
     ],
-    bgDesktop: '/assets/backgrounds/scene_10.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_10.jpg',
+    bgDesktop: './assets/backgrounds/scene_10.jpg',
+    bgMobile: './assets/scenes/mobile/scene_10.jpg',
     layout: 'center',
     theme: 'montage'
   },
@@ -234,8 +234,8 @@ export const STORY_CHAPTERS = [
     dateBadge: 'December 18',
     birthdayHeading: 'Happy Birthday, Saniya!',
     actionText: 'Open Your Letter',
-    bgDesktop: '/assets/backgrounds/scene_11.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_11.jpg',
+    bgDesktop: './assets/backgrounds/scene_11.jpg',
+    bgMobile: './assets/scenes/mobile/scene_11.jpg',
     layout: 'center',
     theme: 'birthday'
   },
@@ -248,8 +248,8 @@ export const STORY_CHAPTERS = [
     tagline: 'For Saniya',
     teluguClimax: 'Mana story inka continue avvali…',
     teluguMeaning: 'Our story should continue…',
-    bgDesktop: '/assets/backgrounds/scene_12.jpg',
-    bgMobile: '/assets/scenes/mobile/scene_12.jpg',
+    bgDesktop: './assets/backgrounds/scene_12.jpg',
+    bgMobile: './assets/scenes/mobile/scene_12.jpg',
     layout: 'center',
     theme: 'letter'
   }
